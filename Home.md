@@ -1,3 +1,9 @@
+### Via data attributes
+Activate a modal without writing JavaScript. Set `data-toggle="bs.modal"` on a controller element, like a button
+```html
+<button type="button" data-toggle="bs.modal">Launch modal</button>
+```
+
 ### Options
 Name | Type | Default | Description
 --- | --- | --- | ---
