@@ -88,7 +88,7 @@ var jQueryObject = $.bootstrap.modal({...}).element();
 ```
 #### .setBody(content)
 ```javascript
-$.bootstrap.modal({ body: 'Default body' }).setTitle('Replacing body');
+$.bootstrap.modal({ body: 'Default body' }).setBody('Replacing body');
 ```
 #### .setTitle(content)
 ```javascript
