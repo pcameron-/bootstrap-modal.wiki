@@ -30,6 +30,8 @@ closeButton.showOnHeader | boolean | true |
 closeButton.showOnFooter | boolean | true |
 templates.modal | string | ```<div class="modal fade" tabindex="-1" role="dialog"><div class="modal-dialog"><div class="modal-content"><div class="modal-body"></div><div class="modal-footer"></div></div></div></div>``` |
 templates.header | string | ```<div class="modal-header"><h4 class="modal-title"></h4></div>``` |
+templates.clearfix | string | ```<div class="clearfix"></div>``` |
+templates.ajaxErrorMessage | string | ```<div class="alert alert-danger">{0}</div>``` | Message that is shown if the ajax method on the `refresh()` method fails, or there is no data returned. `{0}` is replaced with the error string.
 
 ### Options from Bootstrap
 Name | Type | Default | Description
